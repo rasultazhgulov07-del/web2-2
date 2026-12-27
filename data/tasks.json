@@ -1,0 +1,47 @@
+[
+  {
+    "id": "d994f18e-4c74-49e2-8a4d-804e4ee222b7",
+    "title": "Set up the Express project",
+    "description": "Install Express 5 and add start and dev scripts",
+    "status": "done",
+    "dueDate": "2027-01-07",
+    "createdAt": "2026-12-20T08:10:00.000Z",
+    "updatedAt": "2026-12-21T09:00:00.000Z"
+  },
+  {
+    "id": "c2dbfff0-861b-4542-a617-cf29995debff",
+    "title": "Split code into MVC layers",
+    "description": "Routes, controllers, models and middleware folders",
+    "status": "done",
+    "dueDate": "2027-01-09",
+    "createdAt": "2026-12-20T08:20:00.000Z",
+    "updatedAt": "2026-12-24T17:45:00.000Z"
+  },
+  {
+    "id": "503658cb-49df-4bb8-b876-d78cd97e381d",
+    "title": "Write custom middleware",
+    "description": "Request ID, logger, validation, 404 and error handler",
+    "status": "in-progress",
+    "dueDate": "2027-01-12",
+    "createdAt": "2026-12-21T10:05:00.000Z",
+    "updatedAt": "2026-12-26T13:30:00.000Z"
+  },
+  {
+    "id": "f1f51b09-e086-4e7d-9f6e-25fb6f132dc8",
+    "title": "Export Postman collection",
+    "description": "All endpoints and five error cases",
+    "status": "todo",
+    "dueDate": "2027-01-14",
+    "createdAt": "2026-12-22T11:00:00.000Z",
+    "updatedAt": "2026-12-22T11:00:00.000Z"
+  },
+  {
+    "id": "d94439c2-4655-4f0d-87b9-d88e34dd6fd0",
+    "title": "Get ready for the defense",
+    "description": "Explain the path of a request through the layers",
+    "status": "todo",
+    "dueDate": "2027-01-16",
+    "createdAt": "2026-12-22T11:15:00.000Z",
+    "updatedAt": "2026-12-22T11:15:00.000Z"
+  }
+]
